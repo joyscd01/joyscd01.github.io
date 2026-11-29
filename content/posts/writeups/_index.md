@@ -14,6 +14,27 @@ type: "writeups_menu"
 <summary><strong>Insane</strong></summary>
 <ul>
 <li>
+    <strong>Rebound</strong> <span class="os-tag">[Windows]</span>: <a href="pwned/en_writeuphtb_rebound/">EN</a> | <a href="pwned/it_writeuphtb_rebound/">IT</a>
+    <details class="tech-dropdown">
+        <summary></summary>
+        <span class="tech-list">
+            <span>#rid-brute-forcing</span>
+            <span>#asrep-roasting</span>
+            <span>#kerberoasting</span>
+            <span>#bloodhound</span>
+            <span>#genericall</span>
+            <span>#shadow-credentials</span>
+            <span>#certipy-ad</span>
+            <span>#runascs</span>
+            <span>#remotepotato0</span>
+            <span>#gmsa-dump</span>
+            <span>#rbcd</span>
+            <span>#constrained-delegation</span>
+            <span>#dcsync</span>
+        </span>
+    </details>
+</li>
+<li>
     <strong>Reddish</strong> <span class="os-tag">[Linux]</span>: <a href="pwned/en_writeuphtb_reddish/">EN</a> | <a href="pwned/it_writeuphtb_reddish/">IT</a>
     <details class="tech-dropdown">
         <summary></summary>
