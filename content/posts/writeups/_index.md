@@ -136,6 +136,26 @@ type: "writeups_menu"
 <summary><strong>Medium</strong></summary>
 <ul>
 <li>
+    <strong>Administrator</strong> <span class="os-tag">[Windows]</span>: <a href="pwned/en_writeuphtb_administrator/">EN</a> | <a href="pwned/it_writeuphtb_administrator/">IT</a>
+    <details class="tech-dropdown">
+        <summary></summary>
+        <span class="tech-list">
+            <span>#bloodhound</span>
+            <span>#acl-abuse</span>
+            <span>#genericall</span>
+            <span>#forcechangepassword</span>
+            <span>#net-rpc</span>
+            <span>#ftp-credential-reuse</span>
+            <span>#password-safe</span>
+            <span>#hashcat-mode-5200</span>
+            <span>#genericwrite</span>
+            <span>#targeted-kerberoasting</span>
+            <span>#dcsync</span>
+            <span>#pass-the-hash</span>
+        </span>
+    </details>
+</li>
+<li>
     <strong>Backfire</strong> <span class="os-tag">[Linux]</span>: <a href="pwned/en_writeuphtb_backfire/">EN</a> | <a href="pwned/it_writeuphtb_backfire/">IT</a>
     <details class="tech-dropdown">
         <summary></summary>
@@ -268,6 +288,20 @@ type: "writeups_menu"
 <details>
 <summary><strong>Easy</strong></summary>
 <ul>
+<li>
+    <strong>Active</strong> <span class="os-tag">[Windows]</span>: <a href="pwned/en_writeuphtb_active/">EN</a> | <a href="pwned/it_writeuphtb_active/">IT</a>
+    <details class="tech-dropdown">
+        <summary></summary>
+        <span class="tech-list">
+            <span>#anonymous-smb</span>
+            <span>#gpp</span>
+            <span>#gpp-decrypt</span>
+            <span>#ms14-025</span>
+            <span>#rid-brute-forcing</span>
+            <span>#kerberoasting</span>
+        </span>
+    </details>
+</li>
 <li>
     <strong>Alert</strong> <span class="os-tag">[Linux]</span>: <a href="pwned/en_writeuphtb_alert/">EN</a> | <a href="pwned/it_writeuphtb_alert/">IT</a>
     <details class="tech-dropdown">

@@ -12,7 +12,7 @@ enableRobotsTXT = true
   showReadingTime = true
   defaultContentLanguage = "en"
   customCSS = "css/custom.css"
-  defaultTheme = true
+  defaultTheme = "dark"
   disableThemeToggle = true
   copyright = "joy.scd01"
 
